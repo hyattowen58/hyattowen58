@@ -1,4 +1,4 @@
-Hi there! My name is Owen Hyatt. 
+Hi! My name is Owen Hyatt. 
 
 I am a Computer Science student at The Catholic University of America (GPA 3.923), interest in software development, game development, and quantum computing. 
 
